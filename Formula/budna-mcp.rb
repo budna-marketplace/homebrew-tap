@@ -2,8 +2,8 @@ class BudnaMcp < Formula
   desc "MCP tools for the Budna marketplace API"
   homepage "https://github.com/budna-marketplace/mcp"
   url "https://github.com/budna-marketplace/mcp.git",
-      revision: "b8f85d491e51dec1c7b815d3ea3c31445aadea88"
-  version "0.8.2"
+      revision: "5d779fa87b9d0ef34a24481a334841a88e7ac37b"
+  version "0.9.0"
   license "MIT"
 
   depends_on "rust" => :build
